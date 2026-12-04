@@ -1,0 +1,15 @@
+{
+  "object": "CERNQ52",
+  "version": 3,
+  "source": "ESA Meerkat",
+  "probability": 1.0,
+  "diameterLowM": 0.7,
+  "diameterHighM": 0.8,
+  "impactEarlyUtc": "2026-09-06T15:59:00Z",
+  "impactMedianUtc": "2026-09-06T16:12:00Z",
+  "impactLateUtc": "2026-09-06T16:25:00Z",
+  "arrivalPointSeparationKm": 2430,
+  "mayBeInEarthOrbit": false,
+  "message": "A meteoroid with an estimated diameter of 0.7 to 0.8 metres is expected to hit the Earth about 4 hours and 52 minutes from now. The impact is currently expected between 2026-09-06 15:59 UTC and 2026-09-06 16:25 UTC. Estimates of its arrival point are currently about 2,400 km apart, so there is not yet useful information about where it will impact. As soon as we know more then we will update you. This alert is based on the ESA Meerkat reporting system. ESA refer to this object as CERNQ52. The ESA Meerkat alert was based on 11 observations from University of Arizona Mt. Lemmon Survey (Arizona, United States).",
+  "generatedUtc": "2026-09-06T11:20:45Z"
+}
