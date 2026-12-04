@@ -1,0 +1,1 @@
+The expected impact time has passed, and ESA have removed object C45TA51 from their database, so no further alerts are expected for this object. This alert is based on the ESA Meerkat reporting system. ESA refer to this object as C45TA51.
