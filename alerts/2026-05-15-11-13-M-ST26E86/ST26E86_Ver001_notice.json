@@ -1,0 +1,15 @@
+{
+  "object": "ST26E86",
+  "version": 1,
+  "source": "ESA Meerkat",
+  "probability": 0.9978,
+  "diameterLowM": 0.6,
+  "diameterHighM": 1.1,
+  "impactEarlyUtc": "2026-05-15T13:27:00Z",
+  "impactMedianUtc": "2026-05-15T13:42:00Z",
+  "impactLateUtc": "2026-05-15T13:58:00Z",
+  "arrivalPointSeparationKm": null,
+  "mayBeInEarthOrbit": false,
+  "message": "A meteoroid has been detected that may hit Earth \u2013 about 99.8% of simulations predict impact, while the rest don't. Its estimated diameter is between 0.6 and 1.1 metres. We'll update you as soon as we know more. This alert is based on the ESA Meerkat reporting system. ESA refer to this object as ST26E86. The ESA Meerkat alert was based on 4 observations from JPL SynTrack Robotic Telescope, Auberry (California, United States).",
+  "generatedUtc": "2026-05-15T11:14:23Z"
+}
