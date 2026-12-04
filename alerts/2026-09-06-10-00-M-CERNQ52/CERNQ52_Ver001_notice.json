@@ -1,0 +1,15 @@
+{
+  "object": "CERNQ52",
+  "version": 1,
+  "source": "ESA Meerkat",
+  "probability": 0.9564,
+  "diameterLowM": 0.4,
+  "diameterHighM": 1.1,
+  "impactEarlyUtc": "2026-09-06T14:19:00Z",
+  "impactMedianUtc": "2026-09-06T16:21:00Z",
+  "impactLateUtc": "2026-09-06T17:44:00Z",
+  "arrivalPointSeparationKm": null,
+  "mayBeInEarthOrbit": false,
+  "message": "A meteoroid has been detected that may hit Earth \u2013 about 96% of simulations predict impact, while the rest don't. Its estimated diameter is between 0.4 and 1.1 metres. We'll update you as soon as we know more. This alert is based on the ESA Meerkat reporting system. ESA refer to this object as CERNQ52. The ESA Meerkat alert was based on 5 observations from University of Arizona Mt. Lemmon Survey (Arizona, United States).",
+  "generatedUtc": "2026-09-06T10:01:58Z"
+}
