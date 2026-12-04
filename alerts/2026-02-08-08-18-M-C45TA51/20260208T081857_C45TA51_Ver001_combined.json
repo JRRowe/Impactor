@@ -1,0 +1,15 @@
+{
+  "startLat": 32.0488,
+  "startLon": -110.6059,
+  "startHeightKm": 90.0,
+  "endLat": 32.1815,
+  "endLon": -110.5626,
+  "endHeightKm": 20.0,
+  "startInSeconds": 900,
+  "durationSeconds": 3.8,
+  "object": "C45TA51",
+  "version": 1,
+  "startTimeUtc": "2026-02-08T08:34:57.407Z",
+  "endTimeUtc": "2026-02-08T08:35:01.250Z",
+  "generatedUtc": "2026-02-08T08:19:57.000Z"
+}
