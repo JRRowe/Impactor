@@ -1,0 +1,1 @@
+ESA have removed object ST26E86 from their database, so no further alerts are expected for this object. This alert is based on the ESA Meerkat reporting system. ESA refer to this object as ST26E86.
